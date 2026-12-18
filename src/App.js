@@ -24,6 +24,7 @@ import BorderAidsBlog from './components/pages/Blogs/BorderAidsBlog';
 import PaolaCoronadoBlog from './components/pages/Blogs/PaolaCoronadoBlog';
 import RaulGarciaBlog from './components/pages/Blogs/RaulGarciaBlog';
 import BorderlandFashionBlog from './components/pages/Blogs/BorderlandFashionBlog';
+import VisibilityProblemBlog from './components/pages/Blogs/VisibilityProblemBlog';
 
 function App() {
   return (
@@ -53,6 +54,7 @@ function App() {
         <Route path='blog/paola-coronado-blog' Component={PaolaCoronadoBlog} />
         <Route path='blog/raul-garcia-blog' Component={RaulGarciaBlog} />
         <Route path='blog/borderland-fashion-blog' Component={BorderlandFashionBlog} />
+        <Route path='blog/visibility-problem-blog' Component={VisibilityProblemBlog} />
       </Routes>
     </Router>
     </>
